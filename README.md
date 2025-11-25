@@ -29,21 +29,21 @@ Tools and Libraries:
 
 Key Steps:
 
-→ Loaded and explored the dataset
-→ Checked for missing values and data types
-→ Computed summary statistics
-→ Created visualizations to analyze:
-→ Sales distribution
-→ Store area influence on sales
-→ Customer count correlation
-→ Feature correlations
+▹Loaded and explored the dataset
+▹Checked for missing values and data types
+▹Computed summary statistics
+▹Created visualizations to analyze:
+▹Sales distribution
+▹Store area influence on sales
+▹Customer count correlation
+▹Feature correlations
 
 Key Findings:
 
-→ Stores with larger floor areas tend to generate higher sales
-→ Customer footfall has a strong positive correlation with revenue
-→ Item availability shows a moderate impact on store performance
-→ No missing values were detected, making the data suitable for further modeling
+▹Stores with larger floor areas tend to generate higher sales
+▹Customer footfall has a strong positive correlation with revenue
+▹Item availability shows a moderate impact on store performance
+▹No missing values were detected, making the data suitable for further modeling
 
 Project Files:
 
@@ -52,7 +52,7 @@ supermarket_sales.csv – Dataset used
 
 How to Run:
 
-1.Clone the repository
-2.Open the notebook in Jupyter
-3.Install required Python libraries
-4.Run all cells in order
+→ Clone the repository
+→ Open the notebook in Jupyter
+→ Install required Python libraries
+→ Run all cells in order
