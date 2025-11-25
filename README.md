@@ -47,8 +47,8 @@ Key Findings:
 
 Project Files:
 
-Supermarket_Sales_EDA.ipynb – Jupyter notebook containing the analysis
-supermarket_sales.csv – Dataset used
+•Supermarket_Sales_EDA.ipynb – Jupyter notebook containing the analysis
+•supermarket_sales.csv – Dataset used
 
 How to Run:
 
